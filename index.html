@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--
+        Student: Ronan Fisher
+        Final Website submission
+        Date: 12/10/2026
+    -->
+    <meta charset="UTF-8">
+    <meta name="author" content="Ronan Fisher">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ronan Fisher's Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- page header -->
+    <header>
+        <h1>Ronan Fisher</h1>
+
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#interests">Interests</a>
+            <a href="#goals">Goals</a>
+            <a href="#courses">Courses</a>
+			<a href="#course-planner">Course Planner</a>
+            <a href="#images">Images</a>
+            <a href="#catches">Fishing Catches</a>
+			<a href="#visitor-form">Visitor Form</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- This section contains my introduction -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                Welcome to my page, My name is Ronan Fisher! I am a Senior at PFW lookng to finish my Bachelor's degree in IT. I received my Associates of sciecne degree in Informatics at Ivy Tech CC back in 2025. I was a third year systems analyst intern at an insurance company but i recently was promoted to Department Specialist Database. Im still not sure what the job title means but i work with Electronic Data Interchange, SQL database where i write alot of Insert,Delete and Select statements to reteive and manipulate data.
+            </p>
+        </section>
+		
+		<!-- This is my course planner -->
+        <section id="course-planner" aria-labelledby="planner-heading">
+            <h2 id="planner-heading">My Course Planner</h2>
+
+            <form id="course-form" novalidate>
+                <label for="course-name">Course name</label>
+                <input id="course-name" type="text" required>
+
+                <label for="course-credits">Credit hours</label>
+                <input id="course-credits" type="number" min="1" step="1" required>
+
+                <button type="submit">Add Course</button>
+            </form>
+
+            <p id="course-error" role="alert"></p>
+            <p id="course-summary" role="status"></p>
+            <div id="course-list"></div>
+        </section>
+
+        <!-- This section contains my interests -->
+        <section id="interests">
+            <h2>My Interests</h2>
+
+            <ul>
+                <li><span>Technology</span></li>
+                <li>Fishing</li>
+                <li>Hunting (not sure if i can insert images of my hunting achievements)</li>
+            </ul>
+        </section>
+
+        <!-- This section contains my Goals -->
+        <section id="goals">
+            <h2>My Goals</h2>
+
+            <ol>
+                <li>Complete my Bachelors degree in may of 2027</li>
+                <li>Improve my information technology skills</li>
+                <li>Continue building my career in IT</li>
+            </ol>
+
+            <p class="highlight">
+                My goals will shift once i graduate and settle within my career.
+            </p>
+        </section>
+
+        <!-- This section contains my favorite website -->
+        <section id="website">
+            <h2>My Favorite Website</h2>
+
+            <p>
+                Please check out
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+                if you want to unwind and watch funny videos before bed.
+            </p>
+        </section>
+
+        <!-- This section contains my courses -->
+        <section id="courses">
+            <h2>Courses I Am Taking</h2>
+
+            <p>
+                <em>I am continuing my college career this semester by taking <strong>ITC44000, ITC 42000,</strong> ITC 35000 and ITC 31000.</em>
+            </p>
+
+            <!-- i bolded those because those are classes you teach -->
+        </section>
+
+        <!-- This section contains my images using CSS Grid -->
+        <section id="images">
+            <h2>My Images</h2>
+
+            <div class="photo-grid">
+
+                <figure>
+                    <img src="Otto.jpeg"
+                         onerror="this.onerror=null;this.src='placeholder-otto.svg';"
+                         alt="Otto (placeholder shown until original photo is added)"
+                         width="200">
+
+                    <figcaption>This is my puppy Otto</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="salmon2.jpg"
+                         onerror="this.onerror=null;this.src='placeholder-salmon.svg';"
+                         alt="Salmon (placeholder shown until original photo is added)"
+                         width="300">
+
+                    <figcaption>
+                        This is an updated picture of one of my catches from October 2nd 2026 of my annual salmon trip with my buddies.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="trout.jpeg"
+                         onerror="this.onerror=null;this.src='placeholder-trout.svg';"
+                         alt="Trout (placeholder shown until original photo is added)"
+                         width="200">
+
+                    <figcaption>
+                        This is me holding a rainbow trout as it flips out of my hands
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="walleye.jpg"
+                         onerror="this.onerror=null;this.src='placeholder-walleye.svg';"
+                         alt="Walleye (placeholder shown until original photo is added)"
+                         width="200">
+
+                    <figcaption>
+                        This is me holding a 22 inch walleye i caught ice fishing that sat next to my jig for 30 minutes
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- This section contains my fishing catches table -->
+        <section id="catches">
+            <h2>My Fishing Catches</h2>
+
+            <div class="table-scroll">
+                <table class="catches-table">
+                    <caption>Fishing Memories</caption>
+
+                    <thead>
+                        <tr>
+                            <th>Fish</th>
+                            <th>Size</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>King Salmon</td>
+                            <td>15 pounds</td>
+                            <td>Caught at about 6 pm in Frankfort Michgan Betsie River</td>
+                        </tr>
+
+                        <tr>
+                            <td>Rainbow Trout</td>
+                            <td>Around 20 inches</td>
+                            <td>Flipped out of my hands caught in Mongo</td>
+                        </tr>
+
+                        <tr>
+                            <td>Walleye</td>
+                            <td>22 Inches</td>
+                            <td>Caught ice fishing in kendallville</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>		
+				
+		<!-- Responsive Design Fishing Section -->
+		<section id="fishing-highlights">
+			<h2>Fishing Highlights</h2>
+
+			<p>
+				Here are some of my favorite things about fishing.
+			</p>
+
+			<div class="fishing-cards">
+				<article class="fishing-card">
+					<h3>Favorite Fish</h3>
+					<p>
+						Some of my favorite fish to catch are
+						salmon, trout, and walleye.
+					</p>
+				</article>
+
+				<article class="fishing-card">
+					<h3>Fishing Fact</h3>
+					<p>
+						Click the button below to learn a fishing fact.
+					</p>
+
+					<button id="fishingFactButton" type="button">
+						Show Fishing Fact
+					</button>
+
+					<p id="fishingFactMessage" aria-live="polite"></p>
+				</article>
+			</div>
+		</section>
+		
+        <!-- documentation assignment addition: JavaScript interactive features -->
+        <section id="interactive">
+            <h2>Interactive Fishing Features</h2>
+
+            <!-- Dark Mode Button -->
+            <div class="feature">
+                <h3>Change the Appearance</h3>
+
+                <button type="button"
+                        id="theme-button"
+                        aria-pressed="false">
+                    Turn On Dark Mode
+                </button>
+            </div>
+
+            <!-- Random Fishing Tip Button -->
+            <div class="feature">
+                <h3>Fishing Tip</h3>
+
+                <button type="button" id="tip-button">
+                    Show a Fishing Tip
+                </button>
+
+                <p id="tip-result" aria-live="polite">
+                    Click the button for a tip.
+                </p>
+            </div>
+
+            <!-- Fishing Weight Calculator -->
+            <div class="feature">
+                <h3>Catch Weight Calculator</h3>
+
+                <p>
+                    Enter the weights of two catches in pounds.
+                </p>
+
+                <div class="input-row">
+                    <label for="fish-one">First fish (lb)</label>
+
+                    <input type="number"
+                           id="fish-one"
+                           min="0"
+                           step="any"
+                           placeholder="e.g., 2.5">
+
+                    <label for="fish-two">Second fish (lb)</label>
+
+                    <input type="number"
+                           id="fish-two"
+                           min="0"
+                           step="any"
+                           placeholder="e.g., 3">
+                </div>
+
+                <button type="button" id="calculate-button">
+                    Calculate Total
+                </button>
+
+                <p id="weight-result" aria-live="polite">
+                    Your total will appear here.
+                </p>
+            </div>
+        </section>
+		
+		<!-- JavaScript loops, controls, and CSS lab -->
+        <section id="visitor-form">
+            <h2>Visitor Form</h2>
+            <p>This form practices JavaScript validation, loops, checkboxes, radio buttons, and dropdowns.</p>
+
+            <form id="userForm" novalidate>
+                <label for="name">Name:</label>
+                <input type="text" id="name">
+
+                <label for="age">Age:</label>
+                <input type="text" id="age">
+
+                <label for="email">Email:</label>
+                <input type="text" id="email">
+
+                <fieldset>
+                    <legend>Favorite Colors (choose one or more):</legend>
+                    <label><input type="checkbox" name="color" value="Red"> Red</label>
+                    <label><input type="checkbox" name="color" value="Blue"> Blue</label>
+                    <label><input type="checkbox" name="color" value="Green"> Green</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Subscription Type:</legend>
+                    <label><input type="radio" name="sub" value="Free"> Free</label>
+                    <label><input type="radio" name="sub" value="Premium"> Premium</label>
+                </fieldset>
+
+                <label for="country">Country:</label>
+                <select id="country">
+                    <option value="">--Select--</option>
+                    <option value="USA">USA</option>
+                    <option value="UK">UK</option>
+                    <option value="India">India</option>
+                </select>
+
+                <button type="submit">Submit</button>
+            </form>
+            <p id="errorMsg" class="error" role="alert"></p>
+            <p id="formResult" role="status"></p>
+            <p>The dark mode button in Interactive Fishing Features also demonstrates changing CSS with JavaScript.</p>
+        </section>		
+
+        <!-- Character references -->
+        <section id="html-practice">
+            <h2>HTML Practice</h2>
+
+            <p>
+                This is the less than symbol &lt; and this is the greater than symbol &gt; symbol (they are used in very tediously in HTML), and I am learning how to use them in HTML &amp; web programming.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>Email me please</h2>
+
+        <p>
+            <a href="mailto:rbfisher@purdue.edu">Email Me</a>
+        </p>
+
+        <p>Created by Ronan Fisher &copy; 2026</p>
+    </footer>
+
+</body>
+</html>

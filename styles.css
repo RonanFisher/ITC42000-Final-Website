@@ -1,0 +1,389 @@
+/* Ronan Fisher css for index html */
+
+body {
+    margin: 0;
+    background-color: #f4f7fb;
+    color: #243447;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #315c8c;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    border-left: 5px solid #315c8c;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+ul, ol {
+    line-height: 1.5em;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+img {
+    height: auto;
+    max-width: 100%;
+    border: 3px solid #315c8c;
+}
+
+figure {
+    margin: 20px 0;
+}
+
+figcaption {
+    margin-top: 8px;
+}
+
+.highlight {
+    background-color: #fff3b0;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+footer {
+    background-color: #243447;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* the email link was blinding me before */
+
+footer a {
+    color: white;
+}
+
+/* Fishing catches table */
+
+.catches-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.catches-table caption {
+    font-size: 20px;
+    padding: 10px;
+}
+
+.catches-table th,
+.catches-table td {
+    border: 1px solid #315c8c;
+    padding: 10px;
+    text-align: center;
+}
+
+.catches-table th {
+    background-color: #315c8c;
+    color: white;
+}
+
+/* Alternating Table Row Colors */
+
+.catches-table tbody tr:nth-child(even) {
+    background-color: #f4f7fb;
+}
+
+/* Image Grid Layout */
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 20px;
+}
+
+.photo-grid figure {
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+}
+
+.photo-grid img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive grid layout */
+
+@media (max-width: 600px) {
+    .photo-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+}
+
+/* what i added to the documentation assignment: interactive buttons, hover states, accessibility and mobile layout */
+
+nav a:hover,
+nav a:focus-visible {
+    text-decoration: underline;
+}
+
+button {
+    background-color: #315c8c;
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font: inherit;
+}
+
+button:hover,
+button:focus-visible {
+    background-color: #213f64;
+}
+
+.feature {
+    padding: 12px 0;
+    border-top: 1px solid #d9e1ec;
+}
+
+.input-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 12px 0;
+}
+
+input {
+    padding: 8px;
+    max-width: 120px;
+    border: 1px solid #8191a4;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+body.dark-mode {
+    background-color: #162335;
+    color: #eef3f8;
+}
+
+body.dark-mode section {
+    background-color: #24364b;
+    border-left-color: #8bb5e2;
+}
+
+body.dark-mode header {
+    background-color: #152b45;
+}
+
+body.dark-mode footer {
+    background-color: #111b2a;
+}
+
+body.dark-mode a {
+    color: #b7d9ff;
+}
+
+body.dark-mode nav a,
+body.dark-mode footer a {
+    color: white;
+}
+
+body.dark-mode .highlight {
+    background-color: #4c4520;
+    color: white;
+}
+
+body.dark-mode .catches-table th {
+    background-color: #315c8c;
+}
+
+body.dark-mode .catches-table tbody tr:nth-child(even) {
+    background-color: #314862;
+}
+
+body.dark-mode .feature {
+    border-top-color: #53667e;
+}
+
+/* Responsive layout for smaller screens */
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    main {
+        margin: 18px auto;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 16px;
+    }
+}
+
+/* Fishing Cards */
+
+.fishing-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.fishing-card {
+    background-color: #f4f7fb;
+    border: 1px solid #315c8c;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+/* Fishing Fact Button */
+
+.fishing-card button {
+    background-color: #315c8c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.fishing-card button:hover {
+    background-color: #243447;
+}
+
+/* Responsive Fishing Cards */
+
+@media (max-width: 600px) {
+    .fishing-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Course planner */
+
+#course-planner #course-form {
+    display: grid;
+    gap: 0.5rem;
+    max-width: 24rem;
+}
+
+#course-planner #course-form input {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+#course-planner #course-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1rem;
+}
+
+#course-planner .course-card {
+    border: 1px solid #315c8c;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-wrap: anywhere;
+}
+
+#course-planner .course-complete {
+    border-left: 6px solid #25804a;
+}
+
+#course-planner .course-card h3 {
+    margin-top: 0;
+}
+
+#course-planner button {
+    margin: 0.25rem 0.5rem 0.25rem 0;
+}
+
+#course-planner :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+#course-planner #course-error {
+    color: #b42318;
+}
+
+body.dark-mode #course-planner .course-card {
+    border-color: #8bb5e2;
+}
+
+body.dark-mode #course-planner #course-error {
+    color: #ffb4a9;
+}
+/* JavaScript loops and form controls lab */
+#visitor-form #userForm {
+    display: grid;
+    gap: 10px;
+    max-width: 440px;
+}
+
+#visitor-form #userForm > input,
+#visitor-form select {
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid #8191a4;
+    border-radius: 4px;
+    font: inherit;
+}
+
+#visitor-form fieldset {
+    border: 1px solid #8191a4;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+#visitor-form fieldset label {
+    display: inline-block;
+    margin-right: 12px;
+}
+
+#visitor-form fieldset input {
+    max-width: none;
+}
+
+#visitor-form .error {
+    color: #b42318;
+    font-weight: bold;
+}
+
+body.dark-mode #visitor-form .error {
+    color: #ffb4a9;
+}
